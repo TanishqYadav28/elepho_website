@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Elepho Admin Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="admin-body">
+
+<div class="admin-container">
+
+    <div class="admin-card">
+
+        <img src="logo.png" class="admin-logo">
+
+        <h1>ELEPHO</h1>
+
+        <p>Admin Dashboard Login</p>
+
+        <form id="login-form">
+
+            <input
+            type="email"
+            id="admin-email"
+            placeholder="Admin Email"
+            required>
+
+           <input
+    type="password"
+    id="admin-password"
+    placeholder="Password"
+    required>
+
+<div class="show-password-container">
+    <label>
+        <input type="checkbox" id="showPassword">
+        Show Password
+    </label>
+</div>
+
+            <button type="submit">
+
+                Login
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
